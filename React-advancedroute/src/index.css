@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.not,h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-decoration: underline;
+    transform: translate(-50%,-50%);
+    font-weight: 600;
+    font-size: 100px;
+    white-space: wrap;
+}

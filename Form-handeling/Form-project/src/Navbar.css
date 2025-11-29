@@ -1,0 +1,15 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: aliceblue;
+}
+a{
+    color: blue;
+}
+button{
+    margin-top: 0;
+}
+.red{
+    background-color: aqua;
+}
